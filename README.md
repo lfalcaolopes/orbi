@@ -1,12 +1,10 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# orbi
+# Orbi
 
-A personal progressive web app for managing recurring tasks and keeping daily reminders visible on an ESP32 display.
+Orbi explores how one person remembers everyday responsibilities and finds opportunities to act on them.
 
-- [Usage context and open decisions](docs/context.md)
-- [Product requirements](docs/requirements.md)
-- [Architecture and technology choices](docs/architecture.md)
-- [Tasks and recurrence](docs/domain.md)
-- [API contract](docs/api.md)
-- [Engineering proposal for review](docs/engineering.md)
+Discovery is complete. The next phase, Define, uses the evidence to decide which problems matter most. Product scope, interface and technical choices remain open.
+
+- [Current workflow and research sources](docs/context.md)
+- [Development workflow](docs/engineering.md#development-workflow)
