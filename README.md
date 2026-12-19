@@ -4,7 +4,8 @@
 
 Orbi explores how one person remembers everyday responsibilities and finds opportunities to act on them.
 
-Discovery is complete. The next phase, Define, uses the evidence to decide which problems matter most. Product scope, interface and technical choices remain open.
+Discover and Define are complete. Develop will explore how to keep up with personal routines while traveling and make routines easy to change.
 
+- [Approved design brief](docs/design/02-define/design-brief.md)
 - [Current workflow and research sources](docs/context.md)
 - [Development workflow](docs/engineering.md#development-workflow)

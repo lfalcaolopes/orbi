@@ -1,6 +1,8 @@
 # Current context
 
-Orbi is in the Define phase of the Double Diamond. The owner is exploring a personal need. The following accounts describe their current setup. Product scope, behavior, platform and architecture remain open.
+Orbi has completed Discover and Define and is ready for Develop. The [approved design brief](design/02-define/design-brief.md) focuses on keeping up with personal routines while traveling and making routines easy to change. The [next-action prototype](design/prototypes/next-action.html) compares three alternatives. The owner has not selected one. Product scope, behavior, platform and architecture remain open.
+
+The following accounts describe the owner's current setup.
 
 ## Everyday use
 
